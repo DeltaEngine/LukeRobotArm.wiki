@@ -16,6 +16,12 @@ Follow these steps to safely power on, calibrate, and initialize your Luke Robot
 
 ---
 
+## Firmware uploading and resetting flash memory
+
+All details about the firmware can be found in the [Server](/tree/main/Server) folder of this repository. You can do modifications or reset the robot to the standard firmware from the Server folder. Please note that you should use [pioarduino IDE](https://marketplace.visualstudio.com/items?itemName=pioarduino.pioarduino-ide) instead of **PlatformIO** in VSCode because PlatformIO does not longer support the latest ExpressIf libraries, which are needed for the ESP32 chip inside your robot arm. From **pioarduino IDE** Quick Access in VSCode you can select Build, Deploy or Erase Flash so you don't have to memorize any commands.
+
+---
+
 ## Troubleshooting Calibration Failures
 
 If your power supply is interrupted, or if the arm hits an unexpected obstacle during bootup, the calibration sequence will fail. 
