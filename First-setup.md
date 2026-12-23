@@ -14,12 +14,6 @@ Follow these steps to safely power on, and initialize your Luke Robot Arm for th
 4. **Calibration Complete:** Once all axes stop moving, your robot is fully calibrated, homed, and ready for commands!
 
 
-
-## Firmware uploading and resetting flash memory
-
-All details about the firmware can be found in the [Server](/DeltaEngine/LukeRobotArm/tree/main/Server) folder of this repository. You can do modifications or reset the robot to the standard firmware from the Server folder. Please note that you should use [pioarduino IDE](https://marketplace.visualstudio.com/items?itemName=pioarduino.pioarduino-ide) instead of **PlatformIO** in VSCode because PlatformIO does not longer support the latest ExpressIf libraries, which are needed for the ESP32 chip inside your robot arm. From **pioarduino IDE** Quick Access in VSCode you can select Build, Deploy or Erase Flash so you don't have to memorize any commands.
-
-
 ## Wifi Connection
 After Assembling the robot and powering it up you need to connect it to Wi-Fi to start communicating with it, here is how to do so:
 
@@ -27,10 +21,6 @@ After Assembling the robot and powering it up you need to connect it to Wi-Fi to
 2. A page will appear with the available Wi-Fi networks, choose your Wi-Fi to connect Luke to it.
 3. Rejoin your Wi-Fi and you are ready to control your Robot.
 
-
-## Firmware uploading and resetting flash memory
-
-All details about the firmware can be found in the Server folder of this repository. You can do modifications or reset the robot to the standard firmware from the Server folder. Please note that you should use pioarduino IDE instead of PlatformIO in VSCode because PlatformIO does not longer support the latest ExpressIf libraries, which are needed for the ESP32 chip inside your robot arm. From pioarduino IDE Quick Access in VSCode you can select Build, Deploy or Erase Flash so you don't have to memorize any commands.
 
 ## Calibration Failure
 If your power supply is interrupted, or if the arm hits an unexpected obstacle during bootup, the calibration sequence will fail.
