@@ -10,7 +10,7 @@ Extra technical and low level information to help you get your Luke Robot Arm (w
 
 **[[Control modes]]** — Guide to operating the arm via the website, voice, gamepad and other control methods.
 
-**[[Swagger API]]** — Interactive documentation for exploring and testing the robot's API endpoints.
+**[[API]]** — Interactive documentation for exploring and testing the robot's API endpoints.
 
 **[[Examples]]** - Examples on things the robot can do, in different programming languages (python, js, rust, c#, c++, java, etc.)
 
