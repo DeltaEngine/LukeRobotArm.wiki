@@ -22,4 +22,4 @@ Extra technical and low level information to help you get your Luke Robot Arm (w
 ---
 
 ### 🤝 Need Help?
-Encountered a bug or a hardware glitch? Try checking the [Troubleshooting page](https://github.com/DeltaEngine/LukeRobotArm/wiki/Troubleshooting) or [contact us!](mailto:mohammed@deltaengine.net) or open an Issue in the main repository tracker.
+Encountered a bug or a hardware glitch? Try checking the **[[Troubleshooting]]** or [contact us!](mailto:mohammed@deltaengine.net) or open an Issue in the main repository tracker.
